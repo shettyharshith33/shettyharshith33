@@ -1,6 +1,4 @@
 <div align="center">
-Visit : "https://harshithshetty.pages.dev"
-
 <img src="assets/hero-banner.svg" width="100%" alt="Harshith Shetty — Android Developer"/>
 
 <br/>
@@ -12,11 +10,6 @@ Visit : "https://harshithshetty.pages.dev"
 </div>
 
 <br/>
-
-<div align="center">
-  <img src="assets/studio-scene.svg" width="640" alt="a friendly android bot next to a phone showing code, surrounded by floating dev icons"/>
-</div>
-
 <br/>
 
 ## 👋 About Me
@@ -27,6 +20,7 @@ Visit : "https://harshithshetty.pages.dev"
 - 📱 Turning coffee ☕ into **Jetpack Compose** screens
 - 🐞 Breaking code daily, fixing it smarter the next day
 - ✨ Let's build something awesome — and actually ship it
+- More about me : https://harshithshetty.pages.dev
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=3DDC84&height=2&width=800"/>
